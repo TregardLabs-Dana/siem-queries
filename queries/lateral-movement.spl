@@ -1,0 +1,3 @@
+index=sysmon EventCode=1 (Image="*\\PsExec*.exe" OR Image="*\\PSEXESVC.exe" OR Image="*\\wmic.exe" OR Image="*\\wsmprovhost.exe" OR (Image="*\\sc.exe" CommandLine="*create*") OR (Image="*\\schtasks.exe" CommandLine="*/s *") OR CommandLine="*\\\\*\\ADMIN$*")
+| table _time ComputerName User ParentImage Image CommandLine
+| sort -_time

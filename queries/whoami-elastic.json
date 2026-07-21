@@ -1,0 +1,9 @@
+{
+  "query": {
+    "multi_match": {
+      "query": "whoami",
+      "fields": ["process.name", "process.command_line", "process.args", "message"]
+    }
+  },
+  "size": 100
+}
